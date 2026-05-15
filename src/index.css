@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+.clip {
+    /* clip-path: path('M 0 1 C 0 0 0 0 0 0 L 700 0 C 700 0 700 0 700 0 L 700 460 C 700 520 700 520 640 520 L 400 521 C 299 522 298 522 300 580 L 300 638 C 301 700 300 699 180 700 L 80 701 C 0 701 0 701 0 640 Z'); */
+    clip-path: shape(from 0% 0%, line to 100% 50%, line to 0% 100%, close);
+}
+
+.inverted {
+    clip-path: url(#invertedClip);
+    background-color: #513D34;
+}
